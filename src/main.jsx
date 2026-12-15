@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import BookingPage from './BookingPage.jsx';
+import BookingPage from './BookingPage.jsx'
+
 
 // Aceita /b/nome-da-barbearia (padrao) ou ?b=nome-da-barbearia
 function getSlug() {
